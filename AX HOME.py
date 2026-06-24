@@ -5,7 +5,7 @@ import calendar
 from dateutil.relativedelta import relativedelta
 
 # 1. 페이지 기본 설정
-st.set_page_config(page_title="구매그룹 AI Home", page_icon="🚀", layout="wide")
+st.set_page_config(page_title="구매그룹 AI Home", layout="wide")
 
 # 2. 상태 초기화
 if 'posts' not in st.session_state:
